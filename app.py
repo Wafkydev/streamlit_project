@@ -15,7 +15,7 @@ with st.form("profile_form"):
 
     age = st.slider("3. Select your age", min_value=1, max_value=100, value=25)
 
-    agree = st.checkbox("I agree to share this info")
+    agree = st.checkbox("Saya berjanji untuk menyimpan info ini")
 
     submitted = st.form_submit_button("Generate Profile")
 
